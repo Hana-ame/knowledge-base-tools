@@ -3,6 +3,7 @@
 ## 先读
 
 - [README.md](README.md) —— 这个仓库是什么，18 道门各防什么
+- [ARCHITECTURE.md](ARCHITECTURE.md) —— **架构参考**：这套工具链服务的知识库长什么样（目录层级、节点分类、索引体系、字段约定、数量级）
 - [NOTICE.md](NOTICE.md) —— **边界说明**：本仓库不含知识内容
 - [AGENTS.md](AGENTS.md) —— 给 AI agent 的工作纪律（读库前必看）
 

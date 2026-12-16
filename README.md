@@ -10,8 +10,15 @@
 tools/          33 个脚本：18 道门禁 + KB 分析工具
 AGENTS.md       给 AI agent 的工作纪律
 INDEX.md        本切片的入口说明
+ARCHITECTURE.md 架构参考：这套工具链服务的知识库长什么样
 NOTICE.md       边界说明（本仓库有什么、没有什么）
 ```
+
+## 先看架构
+
+[ARCHITECTURE.md](ARCHITECTURE.md) 描述了这套工具链假设的知识库形状：顶层布局、节点前缀分类、索引四类、六字段约定、审阅档位分布、数量级。
+
+如果你要复刻，从那里开始读。
 
 ## 18 道门禁
 
